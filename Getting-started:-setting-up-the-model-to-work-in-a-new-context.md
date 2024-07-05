@@ -9,10 +9,10 @@ added to the GitHub repository as a contributor
 
 ### Data required
 Currently: 4 layers of data
-Water
-Buildings
-Roads (weighting attribute, eg “HIERARCHY” defines what kind of road it is)
-Shelters (entrance data)
+* Water
+* Buildings
+* Roads (weighting attribute, eg “HIERARCHY” defines what kind of road it is)
+* Shelters (entrance data)
 
 ### The CRS: untrustworthy
 
