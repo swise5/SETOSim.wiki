@@ -27,12 +27,10 @@ For Canberra, the proj file looks like this:
 
 ## Synthetic population generation
 
+For a full description, please see [[here|Synthetic-Population-Generation]]. For planning purposes, however, the following data will be required:
 
-### Need: 
-Buildings + Roads
-	Number of individuals + households
-### Optional:
-	Age + sex demographics
-	Family structure for households
-	<EXPAND???>
+* Roads OR Buildings (with highway tag OR `fid` field, respectively)
+* Number of individuals + households
+* Age + sex demographics _(optional)_
+* Family structure for households _(optional)_
 
