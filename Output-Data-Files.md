@@ -39,7 +39,7 @@ In instances of the model where "helper" agents may be tasked with assisting oth
 
 ### EvacuatingRecord <a name="evacRecord_anchor"></a>
 
-The `evacuatingRecord` entry is a timestamped list of the tick of the simulation during which the agent switched to the given status. As mentioned previously, the journey is encoded as a single string, with the different stages delimited by commas. Each step includes a name of the process (eg `START` or `TRAPPED`) combined with the tick of the simulation when the agent transitioned to that status. The format is given as `STATUE_NAME:time`.
+The `evacuatingRecord` entry is a timestamped list of the tick of the simulation during which the agent switched to the given status. As mentioned previously, the journey is encoded as a single string, with the different stages delimited by commas. Each step includes a name of the process (eg `START` or `TRAPPED`) combined with the tick of the simulation when the agent transitioned to that status. The format is given as `STATUS_NAME:time`.
 
 For example, agent 2's record (`START:1227,ENTER_SHELTER:1256,FINISH_EVAC:1257`) means that at time tick 1227, Agent 2 began trying to evacuate; at time 1256, they successfully reached a shelter. They finished their evacuation journey at time 1257.
 
