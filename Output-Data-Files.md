@@ -1,3 +1,5 @@
+## Outputting Data from the simulation
+
 When an instance of the simulation is run, it will produce a file which looks something like this:
 
 ```
@@ -10,12 +12,12 @@ ID	age	status	evacuatingRecord	flooded	x_home	y_home	x_loc	y_loc
 The columns have the following meanings:
 * **ID:** the ID of the individual agent. Usually this will represent a single individual person/evacuee, although it might also represent a household.
 * **age:** the age of the individual agent (or head of household).
-* **status:** the status of the agent at the time the simulation ended. See more about this below.
-* **evacuatingRecord:** a list of the statuses through which an agent has passed during their journey. See more about this below.
+* **status:** the status of the agent at the time the simulation ended ([see more about this](#status_anchor)).
+* **evacuatingRecord:** a list of the statuses through which an agent has passed during their journey ([see more about this](#evacRecord_anchor)).
 * **x_home, y_home:** the x and y coordinates of the agent's home location.
 * **x_loc, y_loc:** the x and y coordinates of the agent at the end of the simulation, representing their final position.
 
-### Status
+### Status <a name="status_anchor"></a>
 
 The agent may finish the simulation in one of several states, based on their location within the behavioural flowchart. Under normal circumstances, these will include the following:
 
@@ -35,7 +37,7 @@ In instances of the model where "helper" agents may be tasked with assisting oth
 * Travel to Dependent - the helper is travelling from wherever they were toward the home of their dependent to help them evacuate.
 * Escort Dependent - the helper is accompanying their dependent as the dependent searches for a shelter.
 
-### EvacuatingRecord
+### EvacuatingRecord <a name="evacRecord_anchor"></a>
 
 The `evacuatingRecord` entry is a timestamped list of the tick of the simulation during which the agent switched to the given status. 
 
